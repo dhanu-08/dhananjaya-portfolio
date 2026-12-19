@@ -26,3 +26,7 @@ dist-ssr
 *.sw?
 fragment-reference/
 
+# Vercel CLI & local env
+.vercel
+.env*
+!.env.example
